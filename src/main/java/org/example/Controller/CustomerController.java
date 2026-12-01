@@ -39,6 +39,7 @@ public class CustomerController {
         return allCustomer;
     }
 
+    @PatchMapping("/update")
     boolean updateCustomer(){
         return  false;
     }
