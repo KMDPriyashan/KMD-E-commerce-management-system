@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @CrossOrigin
-@RequestMapping(name = "customer")
+@RequestMapping(name = "/customer")
 @RequiredArgsConstructor
 public class CustomerController {
 
